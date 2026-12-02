@@ -1,0 +1,68 @@
+{
+  "word": "despite",
+  "info": {
+    "voc": {
+      "verb": [],
+      "noun": [],
+      "adj": [],
+      "adv": [],
+      "other": [
+        "prep. 儘管；不管；雖然（後接名詞或動名詞）"
+      ]
+    },
+    "meaning": "Without being affected by; in spite of a particular obstacle or contrasting condition.",
+    "pronounce": "[dɪˈspaɪt]"
+  },
+  "grammar": {
+    "tenses": null,
+    "family": {
+      "noun": [],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    },
+    "degree": null
+  },
+  "usage": {
+    "synonyms": [
+      "in spite of",
+      "notwithstanding",
+      "regardless of"
+    ],
+    "antonyms": [],
+    "extensions": [
+      "although",
+      "nevertheless",
+      "contrast",
+      "concession"
+    ],
+    "collocations": [
+      {
+        "phrase": "despite + N / V-ing",
+        "translation": "儘管……（介系詞，絕不可加 of）"
+      },
+      {
+        "phrase": "despite the fact that + S + V",
+        "translation": "儘管事實上……（後接完整子句）"
+      },
+      {
+        "phrase": "despite all odds",
+        "translation": "克服重重困難；儘管勝算渺茫"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Despite the heavy rain, hundreds of runners completed the morning marathon.",
+        "translation": "儘管下著傾盆大雨，數百名跑者仍完成了晨間馬拉松。"
+      },
+      {
+        "sentence": "She remained calm despite facing unexpected technical difficulties during the presentation.",
+        "translation": "儘管在簡報途中遭遇突如其來的技術問題，她依然保持冷靜。"
+      },
+      {
+        "sentence": "Despite the fact that he had little prior experience, he quickly mastered the software.",
+        "translation": "儘管他先前幾乎沒有經驗，他仍迅速精通了這套軟體。"
+      }
+    ]
+  }
+}

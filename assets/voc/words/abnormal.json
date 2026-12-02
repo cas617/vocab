@@ -1,0 +1,94 @@
+{
+  "word": "abnormal",
+  "info": {
+    "voc": {
+      "verb": [],
+      "noun": [],
+      "adj": [
+        "異常的；反常的；不正常的"
+      ],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "Deviating from what is normal, usual, or expected, often in a way that causes concern.",
+    "pronounce": "[æbˈnɔrml]"
+  },
+  "grammar": {
+    "tenses": null,
+    "family": {
+      "noun": [
+        {
+          "word": "abnormality",
+          "translation": "異常；反常現象"
+        }
+      ],
+      "verb": [],
+      "adj": [
+        {
+          "word": "abnormal",
+          "translation": "異常的；反常的"
+        }
+      ],
+      "adv": [
+        {
+          "word": "abnormally",
+          "translation": "異常地；反常地"
+        }
+      ]
+    },
+    "degree": {
+      "comparative": "more abnormal",
+      "superlative": "most abnormal"
+    }
+  },
+  "usage": {
+    "synonyms": [
+      "unusual",
+      "irregular",
+      "atypical"
+    ],
+    "antonyms": [
+      "normal",
+      "regular",
+      "typical"
+    ],
+    "extensions": [
+      "anomaly",
+      "deviation",
+      "disorder",
+      "irregularity"
+    ],
+    "collocations": [
+      {
+        "phrase": "abnormal behavior",
+        "translation": "異常行為"
+      },
+      {
+        "phrase": "abnormal cells",
+        "translation": "異常細胞"
+      },
+      {
+        "phrase": "abnormal weather",
+        "translation": "反常天氣"
+      },
+      {
+        "phrase": "abnormal psychology",
+        "translation": "變態心理學；異常心理學"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The doctor noticed abnormal cells in the patient's blood sample during the routine checkup.",
+        "translation": "醫生在例行健檢中發現病人的血液樣本裡有異常細胞。"
+      },
+      {
+        "sentence": "The weather this summer has been abnormal, bringing heavy storms and unusually low temperatures.",
+        "translation": "今年夏天的天氣十分反常，帶來了強烈的暴風雨與異常偏低的氣溫。"
+      },
+      {
+        "sentence": "Engineers immediately shut down the machine after detecting abnormal vibrations.",
+        "translation": "工程師在偵測到異常震動後，立刻關閉了機器。"
+      }
+    ]
+  }
+}

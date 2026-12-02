@@ -1,0 +1,98 @@
+{
+  "word": "accelerate",
+  "info": {
+    "voc": {
+      "verb": [
+        "加速；加快",
+        "促進；使提早發生"
+      ],
+      "noun": [],
+      "adj": [],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "To begin to move more quickly, or to cause a process or development to happen faster.",
+    "pronounce": "[ækˈsɛləˌret]"
+  },
+  "grammar": {
+    "tenses": {
+      "base": "accelerate",
+      "presentSimple": "accelerates",
+      "pastSimple": "accelerated",
+      "pastParticiple": "accelerated",
+      "presentParticiple": "accelerating"
+    },
+    "family": {
+      "noun": [
+        {
+          "word": "acceleration",
+          "translation": "加速；加速度"
+        },
+        {
+          "word": "accelerator",
+          "translation": "加速器；油門"
+        }
+      ],
+      "verb": [
+        {
+          "word": "accelerate",
+          "translation": "加速；促進"
+        }
+      ],
+      "adj": [
+        {
+          "word": "accelerated",
+          "translation": "加速的；速成的"
+        }
+      ],
+      "adv": []
+    },
+    "degree": null
+  },
+  "usage": {
+    "synonyms": [
+      "hasten",
+      "expedite",
+      "quicken"
+    ],
+    "antonyms": [
+      "decelerate",
+      "delay",
+      "impede"
+    ],
+    "extensions": [
+      "momentum",
+      "velocity",
+      "catalyst",
+      "growth"
+    ],
+    "collocations": [
+      {
+        "phrase": "accelerate the pace of + N",
+        "translation": "加快……的步調"
+      },
+      {
+        "phrase": "accelerate economic growth",
+        "translation": "促進經濟成長"
+      },
+      {
+        "phrase": "accelerate climate change",
+        "translation": "加速氣候變遷"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Advances in artificial intelligence have dramatically accelerated scientific research.",
+        "translation": "人工智慧的進展大幅加速了科學研究的步調。"
+      },
+      {
+        "sentence": "The driver stepped on the pedal to accelerate onto the highway.",
+        "translation": "駕駛踩下油門加速駛上高速公路。"
+      },
+      {
+        "sentence": "Melting polar ice caps could accelerate the rise of global sea levels.",
+        "translation": "極地冰帽融化可能會加速全球海平面上升。"
+      }
+    ]
+  }
+}

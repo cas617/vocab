@@ -1,0 +1,116 @@
+{
+  "word": "abuse",
+  "info": {
+    "voc": {
+      "verb": [
+        "濫用；妄用",
+        "虐待；傷害",
+        "辱罵；毀謗"
+      ],
+      "noun": [
+        "濫用；弊端",
+        "虐待；迫害",
+        "辱罵；惡言"
+      ],
+      "adj": [],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "To use something improperly or excessively, or to treat someone cruelly; also refers to improper use, cruel treatment, or insulting language.",
+    "pronounce": "[əˈbjuz] (v.); [əˈbjus] (n.)"
+  },
+  "grammar": {
+    "tenses": {
+      "base": "abuse",
+      "presentSimple": "abuses",
+      "pastSimple": "abused",
+      "pastParticiple": "abused",
+      "presentParticiple": "abusing"
+    },
+    "family": {
+      "noun": [
+        {
+          "word": "abuse",
+          "translation": "濫用；虐待；辱罵"
+        },
+        {
+          "word": "abuser",
+          "translation": "施虐者；濫用者"
+        }
+      ],
+      "verb": [
+        {
+          "word": "abuse",
+          "translation": "濫用；虐待；辱罵"
+        }
+      ],
+      "adj": [
+        {
+          "word": "abusive",
+          "translation": "辱罵的；虐待的"
+        },
+        {
+          "word": "abused",
+          "translation": "受虐的；被濫用的"
+        }
+      ],
+      "adv": [
+        {
+          "word": "abusively",
+          "translation": "辱罵地；虐待地"
+        }
+      ]
+    },
+    "degree": null
+  },
+  "usage": {
+    "synonyms": [
+      "misuse",
+      "mistreat",
+      "exploit"
+    ],
+    "antonyms": [
+      "protect",
+      "respect",
+      "cherish"
+    ],
+    "extensions": [
+      "corruption",
+      "neglect",
+      "harassment",
+      "substance abuse"
+    ],
+    "collocations": [
+      {
+        "phrase": "abuse of power",
+        "translation": "濫用權力"
+      },
+      {
+        "phrase": "substance abuse",
+        "translation": "藥物／物質濫用"
+      },
+      {
+        "phrase": "verbal abuse",
+        "translation": "言語辱罵"
+      },
+      {
+        "phrase": "abuse one's authority",
+        "translation": "濫用職權"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The official was dismissed from office after being found guilty of abusing his power.",
+        "translation": "該名官員被判濫用職權有罪後遭到免職。"
+      },
+      {
+        "sentence": "Strict laws have been enacted to protect children from physical and verbal abuse.",
+        "translation": "當局已制定嚴格法律，以保護兒童免於肢體與言語虐待。"
+      },
+      {
+        "sentence": "Community clinics offer counseling programs for teenagers struggling with substance abuse.",
+        "translation": "社區診所為飽受物質濫用困擾的青少年提供諮商方案。"
+      }
+    ]
+  }
+}

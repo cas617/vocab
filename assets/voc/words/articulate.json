@@ -1,0 +1,108 @@
+{
+  "word": "articulate",
+  "info": {
+    "voc": {
+      "verb": [
+        "清晰地表達；明確闡述",
+        "清楚地發音"
+      ],
+      "noun": [],
+      "adj": [
+        "表達清晰的；口齒伶俐的；善於表達的"
+      ],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "To express an idea or feeling fluently and coherently; having or showing the ability to speak clearly and effectively.",
+    "pronounce": "[ɑrˈtɪkjəˌlet] (v.); [ɑrˈtɪkjəlɪt] (adj.)"
+  },
+  "grammar": {
+    "tenses": {
+      "base": "articulate",
+      "presentSimple": "articulates",
+      "pastSimple": "articulated",
+      "pastParticiple": "articulated",
+      "presentParticiple": "articulating"
+    },
+    "family": {
+      "noun": [
+        {
+          "word": "articulation",
+          "translation": "清晰表達；發音；關節"
+        }
+      ],
+      "verb": [
+        {
+          "word": "articulate",
+          "translation": "清晰地表達；清楚發音"
+        }
+      ],
+      "adj": [
+        {
+          "word": "articulate",
+          "translation": "表達清晰的；口齒伶俐的"
+        },
+        {
+          "word": "inarticulate",
+          "translation": "口齒不清的；不善表達的"
+        }
+      ],
+      "adv": [
+        {
+          "word": "articulately",
+          "translation": "清晰地；口齒伶俐地"
+        }
+      ]
+    },
+    "degree": {
+      "comparative": "more articulate",
+      "superlative": "most articulate"
+    }
+  },
+  "usage": {
+    "synonyms": [
+      "express",
+      "eloquent",
+      "enunciate"
+    ],
+    "antonyms": [
+      "mumble",
+      "inarticulate",
+      "obscure"
+    ],
+    "extensions": [
+      "coherent",
+      "fluent",
+      "rhetoric",
+      "communication"
+    ],
+    "collocations": [
+      {
+        "phrase": "articulate one's thoughts",
+        "translation": "清晰表達某人的想法"
+      },
+      {
+        "phrase": "articulate a vision",
+        "translation": "明確闡述願景"
+      },
+      {
+        "phrase": "an articulate speaker",
+        "translation": "口齒伶俐的演講者"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "She was able to articulate her concerns about the proposal clearly during the committee meeting.",
+        "translation": "她在委員會會議上能夠清晰地表達她對該提案的擔憂。"
+      },
+      {
+        "sentence": "A great teacher can articulate complex scientific theories in simple, relatable terms.",
+        "translation": "優秀的老師能用簡單易懂的語言清楚闡述複雜的科學理論。"
+      },
+      {
+        "sentence": "He is an articulate debater who captures the audience's attention from the very first sentence.",
+        "translation": "他是一位口齒伶俐的辯手，從第一句話就能吸引觀眾的注意力。"
+      }
+    ]
+  }
+}

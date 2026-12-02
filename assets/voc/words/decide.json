@@ -1,0 +1,101 @@
+{
+  "word": "decide",
+  "info": {
+    "voc": {
+      "verb": [
+        "決定；下決心",
+        "決斷；裁決"
+      ],
+      "noun": [],
+      "adj": [],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "To make a choice or reach a conclusion about something after considering alternatives.",
+    "pronounce": "[dɪˈsaɪd]"
+  },
+  "grammar": {
+    "tenses": {
+      "base": "decide",
+      "presentSimple": "decides",
+      "pastSimple": "decided",
+      "pastParticiple": "decided",
+      "presentParticiple": "deciding"
+    },
+    "family": {
+      "noun": [
+        {
+          "word": "decision",
+          "translation": "決定；決策"
+        }
+      ],
+      "verb": [
+        {
+          "word": "decide",
+          "translation": "決定；下決心"
+        }
+      ],
+      "adj": [
+        {
+          "word": "decisive",
+          "translation": "果斷的；決定性的"
+        },
+        {
+          "word": "decided",
+          "translation": "明確的；毫無疑問的"
+        }
+      ],
+      "adv": [
+        {
+          "word": "decisively",
+          "translation": "果斷地；決定性地"
+        }
+      ]
+    },
+    "degree": null
+  },
+  "usage": {
+    "synonyms": [
+      "choose",
+      "determine",
+      "settle"
+    ],
+    "antonyms": [
+      "hesitate",
+      "waver"
+    ],
+    "extensions": [
+      "conclusion",
+      "resolution",
+      "judgment"
+    ],
+    "collocations": [
+      {
+        "phrase": "decide to + V",
+        "translation": "決定要做某事"
+      },
+      {
+        "phrase": "decide on + N",
+        "translation": "選定某事物"
+      },
+      {
+        "phrase": "decide between A and B",
+        "translation": "在 A 與 B 之間做決定"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "She decided to study abroad after graduating from high school.",
+        "translation": "她決定高中畢業後出國留學。"
+      },
+      {
+        "sentence": "We need to decide on a date for the class reunion as soon as possible.",
+        "translation": "我們需要盡快決定同學會的日期。"
+      },
+      {
+        "sentence": "It is difficult to decide between the two job offers because both have clear advantages.",
+        "translation": "這兩份工作邀請各有明顯優勢，很難在兩者之間做決定。"
+      }
+    ]
+  }
+}

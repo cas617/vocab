@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "updatedAt": "2026-12-01T15:00:00Z",
+  "textbooks": [
+    {
+      "id": "gsat-7000",
+      "title": "學測高頻 7000 單",
+      "description": "依 WordAnalysisSchema v2 規範建立之高中學測核心單字庫",
+      "coverColor": "#09090b",
+      "source": "asset",
+      "units": [
+        {
+          "id": "level-3",
+          "title": "Level 3 · 基礎核心範例",
+          "wordCount": 2,
+          "indexPath": "books/gsat-7000/level-3.json"
+        },
+        {
+          "id": "level-5-u1",
+          "title": "Level 5 · Unit 01",
+          "wordCount": 10,
+          "indexPath": "books/gsat-7000/level-5-u1.json"
+        }
+      ]
+    }
+  ]
+}

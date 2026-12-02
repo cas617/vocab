@@ -1,0 +1,95 @@
+{
+  "word": "advocate",
+  "info": {
+    "voc": {
+      "verb": [
+        "提倡；擁護；主張"
+      ],
+      "noun": [
+        "提倡者；擁護者",
+        "辯護律師"
+      ],
+      "adj": [],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "To publicly recommend or support a particular cause or policy; a person who publicly supports or speaks in favor of something.",
+    "pronounce": "[ˈædvəˌket] (v.); [ˈædvəkɪt] (n.)"
+  },
+  "grammar": {
+    "tenses": {
+      "base": "advocate",
+      "presentSimple": "advocates",
+      "pastSimple": "advocated",
+      "pastParticiple": "advocated",
+      "presentParticiple": "advocating"
+    },
+    "family": {
+      "noun": [
+        {
+          "word": "advocate",
+          "translation": "提倡者；擁護者"
+        },
+        {
+          "word": "advocacy",
+          "translation": "提倡；擁護；倡議活動"
+        }
+      ],
+      "verb": [
+        {
+          "word": "advocate",
+          "translation": "提倡；公開主張"
+        }
+      ],
+      "adj": [],
+      "adv": []
+    },
+    "degree": null
+  },
+  "usage": {
+    "synonyms": [
+      "champion",
+      "promote",
+      "endorse"
+    ],
+    "antonyms": [
+      "oppose",
+      "condemn",
+      "discourage"
+    ],
+    "extensions": [
+      "campaign",
+      "reform",
+      "activist",
+      "policy"
+    ],
+    "collocations": [
+      {
+        "phrase": "advocate + N / V-ing",
+        "translation": "提倡……（及物動詞，不加 for）"
+      },
+      {
+        "phrase": "a strong advocate of + N",
+        "translation": "某事物的堅定擁護者"
+      },
+      {
+        "phrase": "play devil's advocate",
+        "translation": "刻意唱反調以激發討論"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Environmental groups strongly advocate reducing single-use plastics in daily life.",
+        "translation": "環保團體強烈提倡在日常生活中減少使用一次性塑膠。"
+      },
+      {
+        "sentence": "She has been a lifelong advocate of equal educational opportunities for rural students.",
+        "translation": "她終生致力於提倡偏鄉學生的平等受教權。"
+      },
+      {
+        "sentence": "During the debate, our teacher played devil's advocate to challenge our assumptions.",
+        "translation": "在辯論課中，老師刻意唱反調來挑戰我們的假設。"
+      }
+    ]
+  }
+}

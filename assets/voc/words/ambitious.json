@@ -1,0 +1,95 @@
+{
+  "word": "ambitious",
+  "info": {
+    "voc": {
+      "verb": [],
+      "noun": [],
+      "adj": [
+        "有雄心壯志的；有抱負的；有野心的",
+        "宏大的；耗費心力的（計畫或目標）"
+      ],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "Having a strong desire and determination to succeed; requiring great effort and determination to achieve.",
+    "pronounce": "[æmˈbɪʃəs]"
+  },
+  "grammar": {
+    "tenses": null,
+    "family": {
+      "noun": [
+        {
+          "word": "ambition",
+          "translation": "雄心；抱負；野心"
+        }
+      ],
+      "verb": [],
+      "adj": [
+        {
+          "word": "ambitious",
+          "translation": "有抱負的；宏大的"
+        },
+        {
+          "word": "unambitious",
+          "translation": "缺乏野心的；安於現狀的"
+        }
+      ],
+      "adv": [
+        {
+          "word": "ambitiously",
+          "translation": "雄心勃勃地"
+        }
+      ]
+    },
+    "degree": {
+      "comparative": "more ambitious",
+      "superlative": "most ambitious"
+    }
+  },
+  "usage": {
+    "synonyms": [
+      "aspiring",
+      "determined",
+      "driven"
+    ],
+    "antonyms": [
+      "complacent",
+      "unambitious",
+      "apathetic"
+    ],
+    "extensions": [
+      "aspiration",
+      "goal",
+      "milestone",
+      "vision"
+    ],
+    "collocations": [
+      {
+        "phrase": "an ambitious project",
+        "translation": "一項宏大的計畫"
+      },
+      {
+        "phrase": "ambitious goals",
+        "translation": "遠大的目標"
+      },
+      {
+        "phrase": "be ambitious for + N",
+        "translation": "渴望獲得……"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The city launched an ambitious plan to achieve carbon neutrality within twenty years.",
+        "translation": "這座城市啟動了一項宏大的計畫，目標在二十年內達成碳中和。"
+      },
+      {
+        "sentence": "As an ambitious young architect, she hoped to design sustainable housing for growing cities.",
+        "translation": "身為一名充滿抱負的年輕建築師，她希望為成長中的城市設計永續住宅。"
+      },
+      {
+        "sentence": "Although the schedule seemed overly ambitious at first, the team delivered the product on time.",
+        "translation": "雖然時程一開始看起來過於緊湊宏大，團隊最終仍準時交付了產品。"
+      }
+    ]
+  }
+}

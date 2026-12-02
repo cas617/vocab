@@ -1,0 +1,100 @@
+{
+  "word": "abide",
+  "info": {
+    "voc": {
+      "verb": [
+        "遵守；服從",
+        "忍受；容忍",
+        "停留；居住（正式／古語）"
+      ],
+      "noun": [],
+      "adj": [],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "To accept or act in accordance with a rule, decision, or recommendation; to tolerate or endure someone or something.",
+    "pronounce": "[əˈbaɪd]"
+  },
+  "grammar": {
+    "tenses": {
+      "base": "abide",
+      "presentSimple": "abides",
+      "pastSimple": "abode",
+      "pastParticiple": "abode",
+      "presentParticiple": "abiding"
+    },
+    "family": {
+      "noun": [
+        {
+          "word": "abode",
+          "translation": "住所；居所"
+        }
+      ],
+      "verb": [
+        {
+          "word": "abide",
+          "translation": "遵守；忍受"
+        }
+      ],
+      "adj": [
+        {
+          "word": "abiding",
+          "translation": "持久的；不變的"
+        },
+        {
+          "word": "law-abiding",
+          "translation": "守法的"
+        }
+      ],
+      "adv": []
+    },
+    "degree": null
+  },
+  "usage": {
+    "synonyms": [
+      "obey",
+      "comply",
+      "tolerate",
+      "endure"
+    ],
+    "antonyms": [
+      "violate",
+      "defy",
+      "disobey"
+    ],
+    "extensions": [
+      "compliance",
+      "regulation",
+      "tolerance",
+      "obligation"
+    ],
+    "collocations": [
+      {
+        "phrase": "abide by + N",
+        "translation": "遵守（規定、協議、決定等）"
+      },
+      {
+        "phrase": "cannot abide + N / V-ing",
+        "translation": "無法忍受某人或某事"
+      },
+      {
+        "phrase": "law-abiding citizen",
+        "translation": "奉公守法的公民"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "All competitors must abide by the official rules set by the committee.",
+        "translation": "所有參賽者都必須遵守委員會制定的正式規則。"
+      },
+      {
+        "sentence": "She cannot abide people who constantly interrupt others during meetings.",
+        "translation": "她無法忍受在會議中不斷打斷別人說話的人。"
+      },
+      {
+        "sentence": "Even after decades apart, he still held an abiding affection for his hometown.",
+        "translation": "即使離開數十年，他對家鄉仍懷有持久不變的情感。"
+      }
+    ]
+  }
+}

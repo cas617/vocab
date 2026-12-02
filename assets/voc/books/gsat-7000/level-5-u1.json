@@ -1,0 +1,57 @@
+{
+  "bookId": "gsat-7000",
+  "unitId": "level-5-u1",
+  "title": "Level 5 · Unit 01",
+  "words": [
+    {
+      "word": "abnormal",
+      "pronounce": "[æbˈnɔrml]",
+      "briefZh": "異常的；反常的；不正常的"
+    },
+    {
+      "word": "abundant",
+      "pronounce": "[əˈbʌndənt]",
+      "briefZh": "豐富的；充裕的；大量的"
+    },
+    {
+      "word": "abuse",
+      "pronounce": "[əˈbjuz] (v.); [əˈbjus] (n.)",
+      "briefZh": "濫用；虐待；辱罵"
+    },
+    {
+      "word": "accelerate",
+      "pronounce": "[ækˈsɛləˌret]",
+      "briefZh": "加速；加快；促進"
+    },
+    {
+      "word": "acknowledge",
+      "pronounce": "[əkˈnɑlɪdʒ]",
+      "briefZh": "承認；認可；確認收到；致謝"
+    },
+    {
+      "word": "advocate",
+      "pronounce": "[ˈædvəˌket] (v.); [ˈædvəkɪt] (n.)",
+      "briefZh": "提倡；擁護；主張"
+    },
+    {
+      "word": "ambitious",
+      "pronounce": "[æmˈbɪʃəs]",
+      "briefZh": "有雄心壯志的；有野心的；宏大的"
+    },
+    {
+      "word": "articulate",
+      "pronounce": "[ɑrˈtɪkjəˌlet] (v.); [ɑrˈtɪkjəlɪt] (adj.)",
+      "briefZh": "清晰地表達；口齒伶俐的"
+    },
+    {
+      "word": "assess",
+      "pronounce": "[əˈsɛs]",
+      "briefZh": "評估；評定；估價"
+    },
+    {
+      "word": "despite",
+      "pronounce": "[dɪˈspaɪt]",
+      "briefZh": "prep. 儘管；不管；雖然"
+    }
+  ]
+}

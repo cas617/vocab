@@ -1,0 +1,99 @@
+{
+  "word": "abundant",
+  "info": {
+    "voc": {
+      "verb": [],
+      "noun": [],
+      "adj": [
+        "豐富的；充裕的；大量的"
+      ],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "Existing or available in large quantities; more than enough.",
+    "pronounce": "[əˈbʌndənt]"
+  },
+  "grammar": {
+    "tenses": null,
+    "family": {
+      "noun": [
+        {
+          "word": "abundance",
+          "translation": "豐富；充裕；大量"
+        }
+      ],
+      "verb": [
+        {
+          "word": "abound",
+          "translation": "大量存在；富於"
+        }
+      ],
+      "adj": [
+        {
+          "word": "abundant",
+          "translation": "豐富的；充裕的"
+        }
+      ],
+      "adv": [
+        {
+          "word": "abundantly",
+          "translation": "豐富地；充分地"
+        }
+      ]
+    },
+    "degree": {
+      "comparative": "more abundant",
+      "superlative": "most abundant"
+    }
+  },
+  "usage": {
+    "synonyms": [
+      "plentiful",
+      "ample",
+      "copious"
+    ],
+    "antonyms": [
+      "scarce",
+      "rare",
+      "insufficient"
+    ],
+    "extensions": [
+      "surplus",
+      "prosperity",
+      "resources",
+      "fertility"
+    ],
+    "collocations": [
+      {
+        "phrase": "abundant natural resources",
+        "translation": "豐富的自然資源"
+      },
+      {
+        "phrase": "abundant evidence",
+        "translation": "充分的證據"
+      },
+      {
+        "phrase": "be abundant in + N",
+        "translation": "富含某物"
+      },
+      {
+        "phrase": "in abundance",
+        "translation": "大量地；充裕地"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "This coastal region is abundant in marine life and attracts researchers from around the world.",
+        "translation": "這片沿海地區富含海洋生物，吸引了來自世界各地的研究人員。"
+      },
+      {
+        "sentence": "There is abundant evidence that regular exercise improves both physical and mental health.",
+        "translation": "有充分的證據顯示，規律運動能同時改善身心健康。"
+      },
+      {
+        "sentence": "Thanks to the abundant rainfall this spring, the farmers expect an excellent harvest.",
+        "translation": "多虧今年春天充沛的降雨，農民預期會有極佳的收成。"
+      }
+    ]
+  }
+}

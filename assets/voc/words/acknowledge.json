@@ -1,0 +1,109 @@
+{
+  "word": "acknowledge",
+  "info": {
+    "voc": {
+      "verb": [
+        "承認；認可",
+        "確認收到（信件、訊息等）",
+        "感謝；致謝",
+        "對……打招呼；理會"
+      ],
+      "noun": [],
+      "adj": [],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "To accept or admit the existence or truth of something; to confirm receipt of something or express gratitude.",
+    "pronounce": "[əkˈnɑlɪdʒ]"
+  },
+  "grammar": {
+    "tenses": {
+      "base": "acknowledge",
+      "presentSimple": "acknowledges",
+      "pastSimple": "acknowledged",
+      "pastParticiple": "acknowledged",
+      "presentParticiple": "acknowledging"
+    },
+    "family": {
+      "noun": [
+        {
+          "word": "acknowledgment",
+          "translation": "承認；感謝；確認回執"
+        },
+        {
+          "word": "acknowledgement",
+          "translation": "承認；感謝（英式拼法）"
+        }
+      ],
+      "verb": [
+        {
+          "word": "acknowledge",
+          "translation": "承認；確認；致謝"
+        }
+      ],
+      "adj": [
+        {
+          "word": "acknowledged",
+          "translation": "公認的；被承認的"
+        }
+      ],
+      "adv": [
+        {
+          "word": "acknowledgedly",
+          "translation": "公認地；普遍承認地"
+        }
+      ]
+    },
+    "degree": null
+  },
+  "usage": {
+    "synonyms": [
+      "admit",
+      "recognize",
+      "confess"
+    ],
+    "antonyms": [
+      "deny",
+      "ignore",
+      "disavow"
+    ],
+    "extensions": [
+      "recognition",
+      "confirmation",
+      "gratitude",
+      "admission"
+    ],
+    "collocations": [
+      {
+        "phrase": "acknowledge that + S + V",
+        "translation": "承認某項事實"
+      },
+      {
+        "phrase": "acknowledge + V-ing",
+        "translation": "承認做過某事"
+      },
+      {
+        "phrase": "acknowledge receipt of + N",
+        "translation": "確認收到某物（常見於正式書信）"
+      },
+      {
+        "phrase": "in acknowledgment of + N",
+        "translation": "為了感謝／表彰……"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The scientist acknowledged that his earlier conclusion had been based on incomplete data.",
+        "translation": "那位科學家承認他先前的結論是基於不完整的數據。"
+      },
+      {
+        "sentence": "Please send a brief email to acknowledge receipt of the signed contract.",
+        "translation": "請寄一封簡短的電子郵件，以確認收到已簽署的合約。"
+      },
+      {
+        "sentence": "The university presented her with an award in acknowledgment of her decades of teaching.",
+        "translation": "大學頒給她一座獎項，以表彰她數十年來的教學貢獻。"
+      }
+    ]
+  }
+}

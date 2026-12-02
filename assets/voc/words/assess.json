@@ -1,0 +1,101 @@
+{
+  "word": "assess",
+  "info": {
+    "voc": {
+      "verb": [
+        "評估；評定；評量",
+        "估價；核定（稅款、罰款等）"
+      ],
+      "noun": [],
+      "adj": [],
+      "adv": [],
+      "other": []
+    },
+    "meaning": "To evaluate or estimate the nature, quality, ability, or value of someone or something.",
+    "pronounce": "[əˈsɛs]"
+  },
+  "grammar": {
+    "tenses": {
+      "base": "assess",
+      "presentSimple": "assesses",
+      "pastSimple": "assessed",
+      "pastParticiple": "assessed",
+      "presentParticiple": "assessing"
+    },
+    "family": {
+      "noun": [
+        {
+          "word": "assessment",
+          "translation": "評估；評定；評量"
+        },
+        {
+          "word": "assessor",
+          "translation": "評估員；評稅員"
+        }
+      ],
+      "verb": [
+        {
+          "word": "assess",
+          "translation": "評估；估價"
+        }
+      ],
+      "adj": [
+        {
+          "word": "assessable",
+          "translation": "可評估的；可課稅的"
+        }
+      ],
+      "adv": []
+    },
+    "degree": null
+  },
+  "usage": {
+    "synonyms": [
+      "evaluate",
+      "appraise",
+      "estimate"
+    ],
+    "antonyms": [
+      "ignore",
+      "neglect"
+    ],
+    "extensions": [
+      "criteria",
+      "benchmark",
+      "risk assessment",
+      "feedback"
+    ],
+    "collocations": [
+      {
+        "phrase": "assess the risk",
+        "translation": "評估風險"
+      },
+      {
+        "phrase": "assess the impact of + N",
+        "translation": "評估……的影響"
+      },
+      {
+        "phrase": "assess the damage",
+        "translation": "評估損害程度"
+      },
+      {
+        "phrase": "assess performance",
+        "translation": "評量表現"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Before investing in the new venture, the board carefully assessed all potential risks.",
+        "translation": "在投資這項新事業前，董事會審慎評估了所有潛在風險。"
+      },
+      {
+        "sentence": "Inspectors visited the town after the typhoon to assess the structural damage to local bridges.",
+        "translation": "颱風過後，檢驗人員前往該鎮評估當地橋梁的結構受損情況。"
+      },
+      {
+        "sentence": "Regular quizzes help students assess their own understanding before the final exam.",
+        "translation": "定期小考能幫助學生在期末考前評估自己的理解程度。"
+      }
+    ]
+  }
+}
